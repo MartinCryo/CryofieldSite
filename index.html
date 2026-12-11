@@ -1,60 +1,191 @@
+
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cryofield | Gentle vocal lofi</title>
-<meta name="description" content="Cryofield is a minimalistic vocal lofi project. Listen to Breathe and more on Spotify.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:#0B1016;color:#DDE7EE;font:17px/1.65 Inter,system-ui,sans-serif}
-a{color:inherit;text-decoration:none}a:hover{color:#9CC3D9}a:focus-visible{outline:2px solid #9CC3D9;outline-offset:3px}
-h1,h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;line-height:1;margin:0}
-h2{font-size:clamp(40px,6vw,60px)}p{margin:0;color:#A9B8C4;max-width:34em}
-.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,32px)}
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:24px;padding-bottom:24px}
-.logo{font:30px 'Instrument Serif',Georgia,serif}nav{display:flex;gap:28px;font-size:15px}
-.hero{min-height:min(560px,75vh);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:16px;padding:clamp(24px,5vw,56px);border-radius:6px;
-background:linear-gradient(to top,rgba(11,16,22,.9),rgba(11,16,22,0) 65%),url(images/hero.jpg) center/cover,linear-gradient(160deg,#2B4152,#16212C 50%,#101821)}
-h1{font-size:clamp(68px,13vw,160px);line-height:.95}
-.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border:1px solid #3A4C5C;border-radius:999px;font-size:15px}
-.main{background:#DDE7EE;color:#0B1016;border-color:#DDE7EE;font-weight:600}.main:hover{color:#0B1016;background:#9CC3D9}
-section{padding-top:96px;padding-bottom:96px}
-.split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}.split>.art{flex:1 1 280px;max-width:440px}.split>div:last-child{flex:1 1 340px;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
-.art{aspect-ratio:1;border-radius:4px;background:var(--img) center/cover,linear-gradient(150deg,#2B4152,#16212C 60%,#121B24)}
-.line{border-top:1px solid #1E2A35}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:32px 24px;margin-top:40px}
-.grid a{display:flex;flex-direction:column}.grid span{margin-top:12px;font-weight:500}small{color:#8193A2;font-size:13px}
-.about{background:#101821}
-#contact{text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px}
-footer{padding-top:28px;padding-bottom:28px;font-size:13px;color:#8193A2}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Cryofield | Gentle vocal lofi</title>
+
+  <meta name="description" content="Cryofield is a minimalistic vocal lofi project. Listen to Breathe and more on Spotify.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-<header class="wrap"><a class="logo" href="#top">Cryofield</a><nav aria-label="Main"><a href="#music">Music</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
-<main id="top">
-<div class="wrap"><div class="hero"><h1>Cryofield</h1><p>Gentle vocal lofi</p>
-<div class="buttons"><a class="btn main" href="https://open.spotify.com/search/Cryofield">Listen on Spotify</a><a class="btn" href="#music">All releases</a></div></div></div>
-<section class="wrap split"><div class="art" style="--img:url(images/breathe.jpg)" role="img" aria-label="Breathe cover art"></div>
-<div><small>Latest single</small><h2>Breathe</h2><p>Soft vocals, a slow beat and plenty of space.</p><a class="btn main" href="https://open.spotify.com/search/Cryofield">Play on Spotify</a></div></section>
-<div class="line" id="music"><section class="wrap"><h2>Releases</h2><div class="grid">
-<a href="https://open.spotify.com/search/Cryofield"><div class="art" style="--img:url(images/breathe.jpg)" role="img" aria-label="Breathe cover art"></div><span>Breathe</span><small>Single</small></a>
-<a href="https://open.spotify.com/search/Cryofield"><div class="art" style="--img:url(images/reflections.jpg)" role="img" aria-label="Reflections cover art"></div><span>Reflections</span><small>Single</small></a>
-<a href="https://open.spotify.com/search/Cryofield"><div class="art" style="--img:url(images/to-the-young.jpg)" role="img" aria-label="To The Young cover art"></div><span>To The Young</span><small>Single</small></a>
-<a href="https://open.spotify.com/search/Cryofield"><div class="art" style="--img:url(images/frozen.jpg)" role="img" aria-label="Frozen cover art"></div><span>Frozen</span><small>Single</small></a>
-<a href="https://open.spotify.com/search/Cryofield"><div class="art" style="--img:url(images/steps.jpg)" role="img" aria-label="Steps cover art"></div><span>Steps</span><small>Single</small></a>
-</div></section></div>
-<div class="about" id="about"><section class="wrap split"><div class="art" style="--img:url(images/portrait.jpg);aspect-ratio:4/5" role="img" aria-label="Cryofield portrait"></div>
-<div><h2>Quiet music with a voice</h2><p>Cryofield is a minimalistic vocal lofi project: calm songs for slowing down.</p></div></section></div>
-<section class="wrap" id="contact"><h2>Get in touch</h2><p>Bookings, sync and collaborations</p>
-<a href="mailto:hello@cryofieldmusic.com">hello@cryofieldmusic.com</a>
-<div class="buttons"><a class="btn" href="https://open.spotify.com/search/Cryofield">Spotify</a><a class="btn" href="https://www.instagram.com/cryofieldmusic">Instagram</a><a class="btn" href="https://www.tiktok.com/@cryofield">TikTok</a></div></section>
-</main>
-<footer class="line"><div class="wrap">© 2026 Cryofield</div></footer>
+
+  <header class="wrap">
+    <a class="logo" href="#top">Cryofield</a>
+
+    <nav aria-label="Main">
+      <a href="#music">Music</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <div class="wrap">
+      <div class="hero">
+
+        <h1>Cryofield</h1>
+
+        <p>Gentle vocal lofi</p>
+
+        <div class="buttons">
+          <a class="btn main" href="https://open.spotify.com/artist/0u2v3gemOVjFhJPHf7nCkH">
+            Listen on Spotify
+          </a>
+
+          <a class="btn" href="#music">
+            All releases
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- LATEST RELEASE -->
+    <section class="wrap split">
+
+      <div
+        class="art"
+        style="--img:url('images/breathe.jpg')"
+        role="img"
+        aria-label="Breathe cover art">
+      </div>
+
+      <div>
+        <small>Latest single</small>
+
+        <h2>Breathe</h2>
+
+        <p>Soft vocals, a slow beat and plenty of space.</p>
+
+        <a class="btn main" href="https://open.spotify.com/album/4baQzFbOyvdRLC6onCWjvO">
+          Play on Spotify
+        </a>
+      </div>
+
+    </section>
+
+    <!-- MUSIC RELEASES -->
+    <div class="line" id="music">
+
+      <section class="wrap">
+
+        <h2>Releases</h2>
+
+        <div class="grid">
+
+          <a href="https://open.spotify.com/search/Cryofield">
+            <div class="art" style="--img:url('images/breathe.jpg')" role="img" aria-label="Breathe cover art"></div>
+            <span>Breathe</span>
+            <small>Single</small>
+          </a>
+
+          <a href="https://open.spotify.com/search/Cryofield">
+            <div class="art" style="--img:url('images/reflections.jpg')" role="img" aria-label="Reflections cover art"></div>
+            <span>Reflections</span>
+            <small>Single</small>
+          </a>
+
+          <a href="https://open.spotify.com/search/Cryofield">
+            <div class="art" style="--img:url('images/to-the-young.jpg')" role="img" aria-label="To The Young cover art"></div>
+            <span>To The Young</span>
+            <small>Single</small>
+          </a>
+
+          <a href="https://open.spotify.com/search/Cryofield">
+            <div class="art" style="--img:url('images/frozen.jpg')" role="img" aria-label="Frozen cover art"></div>
+            <span>Frozen</span>
+            <small>Single</small>
+          </a>
+
+          <a href="https://open.spotify.com/search/Cryofield">
+            <div class="art" style="--img:url('images/steps.jpg')" role="img" aria-label="Steps cover art"></div>
+            <span>Steps</span>
+            <small>Single</small>
+          </a>
+
+        </div>
+
+      </section>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="about" id="about">
+
+      <section class="wrap split">
+
+        <div
+          class="art portrait"
+          style="--img:url('images/portrait.jpg')"
+          role="img"
+          aria-label="Cryofield portrait">
+        </div>
+
+        <div>
+
+          <h2>Quiet music with a voice</h2>
+
+          <p>
+            Cryofield is a minimalistic vocal lofi project:
+            calm songs for slowing down.
+          </p>
+
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- CONTACT -->
+    <section class="wrap" id="contact">
+
+      <h2>Get in touch</h2>
+
+      <p>Bookings, sync and collaborations</p>
+
+      <a href="mailto:hello@cryofieldmusic.com">
+        hello@cryofieldmusic.com
+      </a>
+
+      <div class="buttons">
+
+        <a class="btn" href="https://open.spotify.com/search/Cryofield">
+          Spotify
+        </a>
+
+        <a class="btn" href="https://www.instagram.com/cryofieldmusic">
+          Instagram
+        </a>
+
+        <a class="btn" href="https://www.tiktok.com/@cryofield">
+          TikTok
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="line">
+    <div class="wrap">
+      © 2026 Cryofield
+    </div>
+  </footer>
+
 </body>
 </html>
